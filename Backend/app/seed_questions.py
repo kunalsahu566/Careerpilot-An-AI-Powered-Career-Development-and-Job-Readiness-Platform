@@ -1,4 +1,3 @@
-cat > app/seed_questions.py << 'EOF'
 """
 Run once to populate the questions collection with the assessment question bank.
 
@@ -251,4 +250,3 @@ async def seed():
 
 if __name__ == "__main__":
     asyncio.run(seed())
-EOF

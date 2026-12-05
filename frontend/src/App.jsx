@@ -10,6 +10,8 @@ import SkillGap from "./pages/SkillGap";
 import Readiness from "./pages/Readiness";
 import Recommendations from "./pages/Recommendations";
 import StudyPlan from "./pages/StudyPlan";
+import Assessments from "./pages/Assessments";
+import AssessmentAttempt from "./pages/AssessmentAttempt";
 import Jobs from "./pages/Jobs";
 import Applications from "./pages/Applications";
 
@@ -35,6 +37,8 @@ export default function App() {
             <Route path="/readiness" element={<Readiness />} />
             <Route path="/learning" element={<Recommendations />} />
             <Route path="/study-plan" element={<StudyPlan />} />
+            <Route path="/assessments" element={<Assessments />} />
+            <Route path="/assessments/:attemptId" element={<AssessmentAttempt />} />
             <Route path="/jobs" element={<Jobs />} />
             <Route path="/applications" element={<Applications />} />
           </Route>

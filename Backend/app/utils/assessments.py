@@ -1,4 +1,3 @@
-cat > app/utils/assessments.py << 'EOF'
 """
 Assessment logic. Pure functions (no database, no HTTP) so grading and
 summaries can be tested on their own.
@@ -161,4 +160,3 @@ def build_history(attempts: list, limit: int = 10) -> list:
         }
         for a in completed[:limit]
     ]
-EOF

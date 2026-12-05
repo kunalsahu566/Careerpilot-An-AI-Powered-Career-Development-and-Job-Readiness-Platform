@@ -6,6 +6,7 @@ const CATEGORY_LABELS = {
   skills: "Skills Match",
   profile_completeness: "Profile Completeness",
   projects: "Projects",
+  assessments: "Assessments",
   certifications: "Certifications",
 };
 
@@ -92,7 +93,7 @@ export default function Readiness() {
           <p className="font-medium mb-1">How this is calculated</p>
           <p>
             Your score blends how well your skills match your target role, how complete your
-            profile is, and how many projects and certifications you've added. Fill out more
+            profile is, and how many projects and certifications you've added, plus your skill assessment results. Fill out more
             of your profile and add projects to raise your score.
           </p>
         </div>
